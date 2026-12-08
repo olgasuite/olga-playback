@@ -7,7 +7,7 @@
 ; Arquivo em UTF-8 com BOM (o Inno Setup 6 le os acentos assim).
 
 #define MyAppName "OLGA Playback"
-#define MyAppVersion "2.0.3"
+#define MyAppVersion "2.0.4"
 #define MyAppPublisher "Olga"
 
 [Setup]

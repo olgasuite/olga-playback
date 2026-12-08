@@ -506,7 +506,7 @@ static class J {
     }
 }
 
-// tema da janela de controle (paletas do OLGA Flux)
+// tema da janela de controle (paletas do OLGA Flux; contraste revisto igual ao Flux em 07/12/2026)
 public class Tema {
     public string Id, Nome, Bg, Barra, Painel, Btn, BtnSobre, Borda, Borda2, Lista, Acento, Texto, TextoDim, Mudo, Fonte, FonteMono;
     public double Raio; public bool Claro, Bisel;
@@ -518,16 +518,16 @@ public class Tema {
     }
     public static readonly Tema[] Todos = {
         T("olga", "OLGA (original)", "#1B1B1B", "#262626", "#202020", "#3A3A3A", "#4C4C4C", "#333333", "#555555", "#141414", "#4FA3FF", "#DDDDDD", "#BBBBBB", "#9A9A9A", "Segoe UI", "Consolas", 5, false, false),
-        T("light", "Studio Light", "#F8FAFC", "#FFFFFF", "#F1F5F9", "#F1F5F9", "#E2E8F0", "#E2E8F0", "#CBD5E1", "#FFFFFF", "#2563EB", "#1E293B", "#334155", "#64748B", "Inter, Segoe UI", "Consolas", 6, true, false),
+        T("light", "Studio Light", "#F8FAFC", "#FFFFFF", "#F1F5F9", "#F1F5F9", "#E2E8F0", "#E2E8F0", "#CBD5E1", "#FFFFFF", "#2563EB", "#1E293B", "#334155", "#56657A", "Inter, Segoe UI", "Consolas", 6, true, false),
         T("dark", "Midnight Premiere", "#121212", "#1E1E1E", "#1E1E1E", "#2C2C2C", "#3A3A3A", "#333333", "#444444", "#161616", "#D4AF37", "#E0E0E0", "#BDBDBD", "#A0A0A0", "Inter, Segoe UI", "Consolas", 6, false, false),
-        T("gray", "Cinza", "#FFFFFF", "#F7F7F7", "#EEEEEE", "#EEEEEE", "#E0E0E0", "#CCCCCC", "#BBBBBB", "#FFFFFF", "#333333", "#111111", "#555555", "#777777", "Inter, Segoe UI", "Menlo, Consolas", 4, true, false),
-        T("terminal", "Terminal", "#000000", "#0C0C0C", "#0C0C0C", "#141414", "#1E1E1E", "#1E1E1E", "#2A2A2A", "#000000", "#00E533", "#E0E0E0", "#CCCCCC", "#AAAAAA", "Courier New", "Courier New", 0, false, false),
-        T("win98", "Win98", "#C0C0C0", "#D4D0C8", "#D4D0C8", "#D4D0C8", "#DFDFDF", "#808080", "#606060", "#FFFFFF", "#000080", "#000000", "#222222", "#555555", "Tahoma, MS Sans Serif", "Courier New", 0, true, true),
-        T("doremi", "Doremi", "#1B232B", "#232E38", "#232E38", "#2C3946", "#3A4652", "#3A4652", "#4A5866", "#18202A", "#5AA0D6", "#D6DDE4", "#9AA7B3", "#7D8A97", "Tahoma, Segoe UI", "Courier New", 3, false, false),
-        T("indexof", "Index of", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#F0F0F0", "#C0C0C0", "#808080", "#FFFFFF", "#0000EE", "#000000", "#222222", "#555555", "Times New Roman", "Courier New", 0, true, false),
-        T("vscode", "VS Code", "#1E1E1E", "#323233", "#252526", "#333333", "#3C3C3C", "#3C3C3C", "#5A5A5A", "#252526", "#4DAAFC", "#D4D4D4", "#BBBBBB", "#858585", "Segoe UI", "Consolas", 2, false, false),
-        T("zen", "Zen", "#F2F0E3", "#F7F5EA", "#EAE7D8", "#E3DFCD", "#D9D5C2", "#D1CFC0", "#A9A695", "#F7F5EA", "#BF3316", "#2E2E2E", "#55534A", "#8F8C7D", "Inter, Segoe UI", "Consolas", 8, true, false),
-        T("zen-dark", "Zen escuro", "#1F1F1F", "#262624", "#262624", "#343431", "#3B3B37", "#3C3B34", "#56544A", "#1B1B19", "#F76F53", "#D1CFC0", "#AAA79A", "#7C7A6E", "Inter, Segoe UI", "Consolas", 8, false, false)
+        T("gray", "Cinza", "#FFFFFF", "#F4F4F4", "#E9E9E9", "#E9E9E9", "#DCDCDC", "#B8B8B8", "#8F8F8F", "#FFFFFF", "#333333", "#111111", "#444444", "#5E5E5E", "Inter, Segoe UI", "Menlo, Consolas", 4, true, false),
+        T("terminal", "Terminal", "#000000", "#0C0C0C", "#0C0C0C", "#0F1F12", "#16301B", "#145C25", "#1F8A38", "#000000", "#9DFFB4", "#39FF6A", "#2FD457", "#25B347", "Courier New", "Courier New", 0, false, false),
+        T("win98", "Win98", "#C0C0C0", "#D4D0C8", "#D4D0C8", "#D4D0C8", "#DFDFDF", "#808080", "#606060", "#FFFFFF", "#000080", "#000000", "#222222", "#333333", "Tahoma, MS Sans Serif", "Tahoma, MS Sans Serif", 0, true, true),
+        T("doremi", "Doremi", "#1B232B", "#2A3744", "#2A3744", "#334250", "#3D4D5C", "#45535F", "#566472", "#18202A", "#6FB2E6", "#D6DDE4", "#B4BFC9", "#A3AFBA", "Tahoma, Segoe UI", "Courier New", 3, false, false),
+        T("indexof", "Index of", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#FFFFFF", "#F0F0F0", "#C0C0C0", "#808080", "#FFFFFF", "#0000EE", "#000000", "#222222", "#555555", "Times New Roman", "Times New Roman", 0, true, false),
+        T("vscode", "VS Code", "#1E1E1E", "#323233", "#252526", "#333333", "#3C3C3C", "#3C3C3C", "#5A5A5A", "#252526", "#4DAAFC", "#D4D4D4", "#BBBBBB", "#A0A0A0", "Segoe UI", "Consolas", 2, false, false),
+        T("zen", "Zen", "#F2F0E3", "#F7F5EA", "#EAE7D8", "#E3DFCD", "#D9D5C2", "#D1CFC0", "#A9A695", "#F7F5EA", "#A82C12", "#2E2E2E", "#55534A", "#625F53", "Inter, Segoe UI", "Consolas", 8, true, false),
+        T("zen-dark", "Zen escuro", "#1F1F1F", "#262624", "#262624", "#343431", "#3B3B37", "#3C3B34", "#56544A", "#1B1B19", "#F76F53", "#D1CFC0", "#AAA79A", "#A6A396", "Inter, Segoe UI", "Consolas", 8, false, false)
     };
     public static Tema Achar(string id) { foreach (var x in Todos) if (x.Id == id) return x; return Todos[0]; }
 }
@@ -547,7 +547,7 @@ public static class Ui {
         T = t;
         Fundo = Cor(t.Bg); Barra = Cor(t.Barra); Painel = Cor(t.Painel); Btn = Cor(t.Btn); BtnSobre = Cor(t.BtnSobre);
         Borda = Cor(t.Borda); Borda2 = Cor(t.Borda2); Lista = Cor(t.Lista); Acento = Cor(t.Acento);
-        Texto = Cor(t.Texto); Cinza = Cor(t.Mudo); TextoForte = t.Claro ? Cor(t.Texto) : Cor("#FFFFFF");
+        Texto = Cor(t.Texto); Cinza = Cor(t.Mudo); TextoForte = t.Claro ? Cor(t.Texto) : Cor(t.Id == "terminal" ? t.Texto : "#FFFFFF");   // terminal: tudo no verde do fosforo
         Fonte = new FontFamily(t.Fonte); FonteMono = new FontFamily(t.FonteMono); Raio = t.Raio; Bisel = t.Bisel;
         Verde = t.Claro ? Cor("#1B7A34") : Cor("#2EB84B");
         Amarelo = t.Claro ? Cor("#9A6200") : Cor("#FFC83D");
@@ -557,8 +557,8 @@ public static class Ui {
     public static Brush TextoSobre(Brush fundo) {
         var s = fundo as SolidColorBrush; if (s == null) return TextoForte;
         Color c = s.Color; double l = (0.299 * c.R + 0.587 * c.G + 0.114 * c.B) / 255.0;
-        if (c.A < 128) return T.Claro ? Cor(T.Texto) : Brushes.White;
-        return l > 0.6 ? Cor(T.Claro ? T.Texto : "#111111") : Brushes.White;
+        if (c.A < 128) return T.Claro ? Cor(T.Texto) : TextoForte;
+        return l > 0.6 ? Cor(T.Claro ? T.Texto : "#111111") : (l < 0.2 ? TextoForte : Brushes.White);
     }
     public static string Tempo(TimeSpan t) {
         if (t < TimeSpan.Zero) t = TimeSpan.Zero;
@@ -1601,7 +1601,7 @@ public class FilaPrio {
 
 public class Prog {
     const string FMT = "OlgaPlaybackItens";
-    public const string VERSAO = "2.0.3";
+    public const string VERSAO = "2.0.4";
     public static string PastaPrograma = "";   // onde esta o Playback.ps1 (o ffmpeg.exe do instalador fica junto)
     Application app;
     Dispatcher disp;
